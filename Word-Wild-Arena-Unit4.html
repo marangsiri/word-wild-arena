@@ -235,10 +235,10 @@ body{overflow-x:hidden}.hero{padding:0;gap:0}
 /* ห้องรอบนจอทีวี: เต็มจอพอดี ไม่ต้องเลื่อน */
 body:is([data-screen=lobby],[data-screen=board],[data-screen=podium]) .thead{display:none}body[data-screen=lobby] .teach{max-width:none;padding:0}
 .lb-lob{max-width:none;display:grid;grid-template-columns:minmax(300px,27vw) minmax(0,1fr);gap:18px;height:100vh;height:100dvh;padding:16px}
-.lb-jn{background:var(--c-paper);border:3.5px solid var(--ink);border-radius:26px;padding:12px 16px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:min(8px,1vh);min-height:0;overflow:auto}
+.lb-jn{background:var(--c-paper);border:3.5px solid var(--ink);border-radius:26px;padding:12px 16px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:min(8px,1vh);min-height:0;overflow:auto}
 .lb-jn h2{margin:0;background:var(--c-sun);border:3px solid var(--ink);border-radius:16px;padding:3px 24px;font-size:clamp(1.3rem,1.7vw,2.1rem);font-weight:600}.lb-jn p{margin:0}.lb-cl{font-weight:500;font-size:clamp(1rem,1.15vw,1.4rem)}
-.lb-code{font-weight:600;font-size:clamp(4.4rem,8.6vw,11rem);line-height:1;letter-spacing:.04em;color:var(--pink);font-variant-numeric:tabular-nums}
-.lb-qr{border:3.5px solid var(--ink);border-radius:18px;overflow:hidden;background:#fff;width:min(100%,40vh)}.lb-qr svg{display:block;width:100%}
+.lb-code{font-weight:600;font-size:clamp(4rem,min(8.6vw,14vh),11rem);line-height:1;letter-spacing:.04em;color:var(--pink);font-variant-numeric:tabular-nums}
+.lb-qr{flex:none;border:3.5px solid var(--ink);border-radius:18px;overflow:hidden;background:#fff;width:min(100%,36vh)}.lb-qr svg{display:block;width:100%}
 .lb-url{font-size:clamp(.85rem,.95vw,1.15rem);line-height:1.35;overflow-wrap:anywhere;max-width:100%}
 .lb-rt{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;min-width:0;min-height:0}
 .lb-rt header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-right:50px}.lb-n{background:#fff;border:3.5px solid var(--ink);border-radius:99px;padding:2px 24px;font-size:clamp(1.5rem,2.1vw,2.6rem);font-weight:600;font-variant-numeric:tabular-nums}
